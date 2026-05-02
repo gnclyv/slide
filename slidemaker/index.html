@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <title>SlideGen-X | AI Masterpiece</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="sidebar">
+        <div class="logo">SlideGen<span>X</span></div>
+        <div class="input-group">
+            <label>Mövzu nədir?</label>
+            <textarea id="prompt" placeholder="Məsələn: Biotexnologiya və gələcək..."></textarea>
+        </div>
+        <div class="input-group">
+            <label>Stil seçin</label>
+            <select id="styleSelector">
+                <option value="modern-dark">Modern SaaS Dark</option>
+                <option value="glassmorphism">Glassmorphism</option>
+                <option value="cyberpunk">Cyberpunk Neon</option>
+                <option value="minimal">Minimalist Clean</option>
+            </select>
+        </div>
+        <button onclick="createPresentation()" id="magicBtn">Sənəti Yarat ✨</button>
+    </div>
+
+    <main id="view-port">
+        <div id="canvas">
+            <!-- Slaydlar bura gələcək -->
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html> 
